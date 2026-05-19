@@ -1,0 +1,8 @@
+- Register a New User : Go to the application in your browser and register a new account (e.g., manager@example.com ).
+- Promote the User : Open your terminal and run the following command in the server directory:
+```
+cd server
+node promote-manager.js 
+manager@example.com
+``` (Replace manager@example.com with the email you actually used to register) .
+- Login : Now, go back to the login page and use that same email and password. You will be automatically redirected to the Manager Dashboard .
